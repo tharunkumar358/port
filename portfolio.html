@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Soleti Tharun Kumar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1e2229; /* Matches the exact dark tone */
+        }
+        /* Custom glowing effect for the button */
+        .btn-glow {
+            box-shadow: 0 0 15px rgba(132, 225, 83, 0.4);
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-black">
+
+    <header class="w-full max-w-7xl mx-auto px-6 md:px-12 py-6 flex justify-between items-center z-10">
+        <div class="text-xl md:text-2xl font-bold tracking-wide">
+            My Portfolio
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+            <a href="#" class="hover:text-white transition duration-300">Home</a>
+            <a href="#" class="hover:text-white transition duration-300">About</a>
+            <a href="#" class="hover:text-white transition duration-300">Portfolio</a>
+            <a href="#" class="hover:text-white transition duration-300">Future Plan</a>
+            <a href="#" class="hover:text-white transition duration-300">Contact</a>
+        </nav>
+        <div class="md:hidden text-xl cursor-pointer">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main class="flex-grow w-full max-w-7xl mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center justify-center md:justify-between gap-12 py-12 md:py-0">
+        
+        <div class="w-full md:w-1/2 flex flex-col space-y-6 text-center md:text-left items-center md:items-start">
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight">
+                Soleti Tharun Kumar
+            </h1>
+            
+            <h2 class="text-xl md:text-3xl font-bold">
+                I'm a <span class="text-[#84e153]">Web Developer</span>
+            </h2>
+            
+            <p class="text-gray-400 text-sm md:text-base leading-relaxed max-w-xl">
+                I am a B.Tech student specializing in Computer Science and Artificial Intelligence. I have a strong foundation in HTML and CSS, which I use to create engaging and responsive web designs and by using HTML/CSS I can create this portfolio. I am passionate about exploring technology and expanding my skills in AI and software development.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-6 pt-4 w-full justify-center md:justify-start">
+                <a href="#" class="bg-[#84e153] text-black font-semibold px-6 py-3 rounded-full btn-glow hover:bg-[#72c744] transition-all duration-300 whitespace-nowrap">
+                    Download CV
+                </a>
+                
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full md:w-1/2 flex justify-center items-center relative">
+            <div class="relative w-72 h-72 md:w-[450px] md:h-[450px] flex items-center justify-center">
+                
+                <div class="absolute inset-0 border-2 border-transparent border-t-[#84e153] border-b-[#84e153] rounded-full animate-[spin_20s_linear_infinite] opacity-80"></div>
+                <div class="absolute inset-2 border border-transparent border-l-[#84e153] border-r-[#84e153] rounded-full animate-[spin_10s_linear_infinite_reverse] opacity-40"></div>
+
+                <img src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp" alt="Soleti Tharun Kumar" 
+                     class="w-[85%] h-[85%] object-cover rounded-full relative z-10 drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]">
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="w-full py-4 text-center text-xs text-gray-600">
+        &copy; 2026 Soleti Tharun Kumar. All rights reserved.
+    </footer>
+
+</body>
+</html>
