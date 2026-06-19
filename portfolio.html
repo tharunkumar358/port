@@ -3,90 +3,276 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio - Soleti Tharun Kumar</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #1e2229; /* Matches the exact dark tone */
+            background-color: #1b1e24;
+            margin: 0;
         }
-        /* Custom glowing effect for the button */
-        .btn-glow {
-            box-shadow: 0 0 15px rgba(132, 225, 83, 0.4);
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            scroll-snap-align: start;
+        }
+
+        .navbar-custom {
+            height: 10vh;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #08abcb;
+            padding: 0 20px;
+            position: fixed; 
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        .navbar-custom h1 {
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            margin-left: 25px;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #f6f7f9;
+        }
+
+        .content p {
+            color: #0dcaf0;
+            font-size: 18px;
+            line-height: 1.6;
+            border: 1px solid whitesmoke;
+            box-shadow: 0 0 13px whitesmoke;
+            margin-left: 20%;
+            margin-right: 15%;
+            word-spacing: 5px;
+            padding: 20px;
+        }
+
+        .profile-img {
+            width: 350px;
+            height: auto;
+            border: 2px solid aqua;
+            box-shadow: 0 0 20px aquamarine;
+            border-radius: 10px;
+        }
+
+        .btn-custom {
+            margin-top: 15px;
+        }
+        
+        .section-card {
+            background: #2a2f38;
+            border: 1px solid rgba(132, 225, 83, 0.2);
+            border-radius: 20px;
+            padding: 25px 30px; 
+            height: 100%;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-card:hover {
+            transform: translateY(-10px);
+            border-color: #80e748;
+            box-shadow: 0 20px 25px rgba(24, 239, 88, 0.2);
+        }
+
+        #contact {
+            position: relative;
+            padding-bottom: 80px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: transparent;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+        #foot {
+            display: inline-block;
+            color: beige;
+            font-size: 16px;
+        }
+        
+        .contact-card {
+            background: #2a2f38;
+            border: 1px solid rgba(132, 225, 83, 0.2);
+            border-radius: 20px;
+            padding: 25px 30px;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: left;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            border-color: #80e748;
+            box-shadow: 0 20px 25px rgba(24, 239, 88, 0.2);
+        }
+
+
+        #future{
+            color: beige;
         }
     </style>
 </head>
-<body class="text-white min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-black">
-
-    <header class="w-full max-w-7xl mx-auto px-6 md:px-12 py-6 flex justify-between items-center z-10">
-        <div class="text-xl md:text-2xl font-bold tracking-wide">
-            My Portfolio
+<body>
+    <div class="container-fluid navbar-custom">
+        <h1>Portfolio</h1>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#project">Projects</a>
+            <a href="#future">Future Plan</a>
+            <a href="#contact">Contact</a>
+            <button class="btn btn-info ms-3">Info</button>
         </div>
-        <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
-            <a href="#" class="hover:text-white transition duration-300">Home</a>
-            <a href="#" class="hover:text-white transition duration-300">About</a>
-            <a href="#" class="hover:text-white transition duration-300">Portfolio</a>
-            <a href="#" class="hover:text-white transition duration-300">Future Plan</a>
-            <a href="#" class="hover:text-white transition duration-300">Contact</a>
-        </nav>
-        <div class="md:hidden text-xl cursor-pointer">
-            <i class="fas fa-bars"></i>
-        </div>
-    </header>
+    </div>
 
-    <main class="flex-grow w-full max-w-7xl mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center justify-center md:justify-between gap-12 py-12 md:py-0">
-        
-        <div class="w-full md:w-1/2 flex flex-col space-y-6 text-center md:text-left items-center md:items-start">
-            <h1 class="text-4xl md:text-6xl font-bold tracking-tight">
-                Soleti Tharun Kumar
-            </h1>
+    <section id="home" class="offset">
+        <div class="row align-items-center w-100">
+            <div class="col-md-5 text-center">
+                <img src="image.png" alt="Profile" class="profile-img">
+            </div>
+            <div class="col-md-7">
+                <h1 style="color:whitesmoke;">Hello!</h1>
+                <h2 style="color:whitesmoke;">Soleti Tharun Kumar</h2>
+                <h2>
+                    <font face="Monotype Corsiva" color="beige">Building modern </font>
+                    <font color="beige">&</font>
+                    <font face="Monotype Corsiva" color="yellowgreen"> Responsive <br>web pages</font>
+                </h2>
+                <i><font color="#0dcaf0" size="4">
+                    I am a Computer Science student passionate about programming and web development.
+                    I enjoy building responsive websites and learning modern technologies.
+                    My skills include C, Java, Python, HTML, CSS and JavaScript.
+                    I am always eager to improve my technical knowledge and create user-friendly applications.
+                </font></i>
+                <button class="btn btn-primary btn-custom">Download CV</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="content">
+        <h2 style="color:yellowgreen;">About Me</h2>
+        <p>
+            A dedicated Web Developer and B.Tech student in Computer
+            Science and Engineering.
+
+            I have a strong passion for designing and developing
+            responsive websites that combine creativity with
+            functionality.<br>
+
+            My expertise includes HTML, CSS, JavaScript, 
+            C, Python, Java and modern web design principles.
+            I enjoy transforming ideas into interactive digital
+            experiences and continuously improving my skills
+            through practical projects and hands-on learning.
+
+            My goal is to become a AI Full-Stack Developer and
+            contribute to innovative software solutions that
+            create real-world impact.
+        </p>
+    </section>
+
+    <section id="project" class="container py-5">
+        <h2 style="color: yellowgreen;" class="mb-4">Projects</h2>
+
+        <div class="row g-4 w-100 justify-content-center">
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">Portfolio</h3>
+                    <p style="color: #d0d5e4;">Developed a responsive personal portfolio using HTML, CSS, and Javascript with smooth scrolling and modern UI design.</p>
+                </div>
+            </div>
             
-            <h2 class="text-xl md:text-3xl font-bold">
-                I'm a <span class="text-[#84e153]">Web Developer</span>
-            </h2>
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">Restaurant Management</h3>
+                    <p style="color: #d0d5e4;">Developed a responsive Restaurant Management System using HTML, CSS, and Javascript having sections for the owner, employee, and customer.</p>
+                </div>
+            </div>
             
-            <p class="text-gray-400 text-sm md:text-base leading-relaxed max-w-xl">
-                I am a B.Tech student specializing in Computer Science and Artificial Intelligence. I have a strong foundation in HTML and CSS, which I use to create engaging and responsive web designs and by using HTML/CSS I can create this portfolio. I am passionate about exploring technology and expanding my skills in AI and software development.
-            </p>
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">E-Commerce Site</h3>
+                    <p style="color: #d0d5e4;">Developed a responsive online storefront using HTML, CSS, and JavaScript with feature-rich product catalogs and interactive carts.</p>
+                </div>
+            </div>
             
-            <div class="flex flex-col sm:flex-row items-center gap-6 pt-4 w-full justify-center md:justify-start">
-                <a href="#" class="bg-[#84e153] text-black font-semibold px-6 py-3 rounded-full btn-glow hover:bg-[#72c744] transition-all duration-300 whitespace-nowrap">
-                    Download CV
-                </a>
-                
-                <div class="flex space-x-4">
-                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" class="w-10 h-10 border border-[#84e153] rounded-full flex items-center justify-center text-[#84e153] hover:bg-[#84e153] hover:text-black transition-all duration-300">
-                        <i class="fab fa-instagram"></i>
-                    </a>
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">Digital Clock</h3>
+                    <p style="color: #d0d5e4;">Created a custom dynamic digital clock using modern styling and works efficiently.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">Fixed Deposite Calculator</h3>
+                    <p style="color: #d0d5e4;">Built a fixed deposite calculator that can be useful while we investing the mone.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="section-card text-center">
+                    <h3 style="color: #15e171;">Body Mass Index Calculator</h3>
+                    <p style="color: #d0d5e4;">Designed a BMI calculator useful for checking the category of our weight.</p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="w-full md:w-1/2 flex justify-center items-center relative">
-            <div class="relative w-72 h-72 md:w-[450px] md:h-[450px] flex items-center justify-center">
-                
-                <div class="absolute inset-0 border-2 border-transparent border-t-[#84e153] border-b-[#84e153] rounded-full animate-[spin_20s_linear_infinite] opacity-80"></div>
-                <div class="absolute inset-2 border border-transparent border-l-[#84e153] border-r-[#84e153] rounded-full animate-[spin_10s_linear_infinite_reverse] opacity-40"></div>
-
-                <img src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp" alt="Soleti Tharun Kumar" 
-                     class="w-[85%] h-[85%] object-cover rounded-full relative z-10 drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)]">
-            </div>
+    <section id="future" class="offset">
+        <h2 style="color:yellowgreen;" class="mb-4">Future Plan</h2>
+        <div class="section-card">
+            <ul style="color: #d0d5e4; list-style-type: none; padding-left: 0; line-height: 2;">
+                <li>✔ Master JavaScript and React.js</li>
+                <li>✔ Learn Full-Stack Web Development</li>
+                <li>✔ Explore Artificial Intelligence & Modern Technologies</li>
+                <li>✔ Build Real-World Industry Projects</li>
+                <li>✔ Become a Professional Full-Stack Developer</li>
+            </ul>
         </div>
+    </section>
+    
+    <section id="contact" class="offset">
+        <h2 style="color:yellowgreen;" class="mb-4">Contact</h2>
+        <div class="contact-card">
+            <div class="contact-text">
+                <font color="yellowgreen" size="6">E-mail </font><font color="beige" size="4">  : 24761a05i6@lbrce.ac.in</font>
+            </div>
+            <div class="contact-text">
+                <font color="yellowgreen" size="6">Contact</font><font color="beige" size="4"> : +91 9182736450</font>
+             </div>
+        </div>
+        <footer>
+            <span id="foot">@ 2026 Soleti Tharun Kumar</span>
+        </footer>
+    </section>
 
-    </main>
-
-    <footer class="w-full py-4 text-center text-xs text-gray-600">
-        &copy; 2026 Soleti Tharun Kumar. All rights reserved.
-    </footer>
-
+    <script>
+        window.onload = function() {
+            window.scrollTo(0, 0);
+        };
+    </script>
 </body>
 </html>
